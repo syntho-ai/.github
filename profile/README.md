@@ -1,4 +1,4 @@
-## Syntho - Synthetic Test Data Management Platform
+## Synthetic Test Data Management Platform
 
 Real data problematic? Generate data that mimics real data, safely and efficiently, using synthetic data.
 
